@@ -192,6 +192,14 @@ class AppController {
     const iosModal = document.getElementById('ios-install-modal');
     const closeIosBtn = document.getElementById('close-ios-install-btn');
 
+    // عند الدخول من داخل تطبيق «بطل المستقبل» (?from=kids) لا نعرض أي اقتراح تثبيت
+    const arrivedFromKids = new URLSearchParams(window.location.search).get('from') === 'kids';
+    if (arrivedFromKids) {
+      installBanner.classList.add('hidden');
+      headerInstallBtn.classList.add('hidden');
+      return;
+    }
+
     // كشف ما إذا كان التطبيق مثبتاً بالفعل
     const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone;
     if (isStandalone) {
