@@ -1,25 +1,24 @@
 // Service Worker لتشغيل تطبيق البطل المسلم بدون إنترنت (أوفلاين)
-const CACHE_NAME = 'bustan-alazkar-v18';
+const CACHE_NAME = 'bustan-alazkar-v19';
 const ASSETS = [
   './',
   './index.html',
-  './test-voice.html',
-  './style.css?v=18',
+  './style.css?v=19',
   './manifest.json',
   './icons/icon.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',
-  './js/wake-lock.js?v=18',
-  './js/azkar-data.js?v=18',
-  './js/wudu-data.js?v=18',
-  './js/morning-evening-data.js?v=18',
-  './js/prayer-data.js?v=18',
-  './js/aqeedah-data.js?v=18',
-  './js/audio.js?v=18',
-  './js/tree.js?v=18',
-  './js/confetti.js?v=18',
-  './js/salawat-tracker.js?v=18',
-  './js/app.js?v=18'
+  './js/wake-lock.js?v=19',
+  './js/azkar-data.js?v=19',
+  './js/wudu-data.js?v=19',
+  './js/morning-evening-data.js?v=19',
+  './js/prayer-data.js?v=19',
+  './js/aqeedah-data.js?v=19',
+  './js/audio.js?v=19',
+  './js/tree.js?v=19',
+  './js/confetti.js?v=19',
+  './js/salawat-tracker.js?v=19',
+  './js/app.js?v=19'
 ];
 
 self.addEventListener('install', event => {
